@@ -1,0 +1,16 @@
+# Both notebooks ran on Python 3.12.5, CPU only.
+# Task 2 printed: numpy 2.2.6, pandas 2.2.3, scipy 1.13.1, scikit-learn 1.6.1.
+# Task 1 printed: torch 2.12.1+cpu; other Task 1 versions were not recorded.
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.13.1
+scikit-learn==1.6.1
+matplotlib
+seaborn
+# Task 1 only
+torch
+torchvision
+opencv-python-headless
+Pillow
+tqdm
+jupyter

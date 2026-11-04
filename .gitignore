@@ -1,0 +1,14 @@
+# Competition data, images, model checkpoints and run outputs are not redistributed
+*.csv
+*.jpg
+*.png
+!assets/*.png
+*.pt
+*.pth
+outputs/
+data/
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
