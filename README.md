@@ -13,6 +13,18 @@ Two small, CPU-only solutions for the HoloMine Data Science Competition (Septemb
 
 No leaderboard score is recorded in this repository; the numbers above are internal validation only. The competition data is not included.
 
+## Ringkasan untuk HR dan pembaca non-IT
+
+**Masalahnya.** Dua tugas: (1) mengelompokkan foto mamografi menjadi normal, jinak, atau ganas; (2) menebak harga properti hanya dari teks iklannya.
+
+**Yang saya kerjakan.** Untuk keduanya, saya mengunci sebagian data sebagai ujian akhir yang hanya dibuka sekali, lalu memilih model hanya dari validasi silang. Tugas 1 memakai ResNet-18; tugas 2 memakai TF-IDF dan regresi Ridge.
+
+**Hasilnya.** Tidak ada peringkat tercatat. Skor internal: macro F1 0,58 (validasi) dan 0,38 (ujian akhir) untuk mamografi; galat rata-rata sekitar 412 ribu untuk harga properti. Selisih validasi dan ujian akhir dilaporkan apa adanya.
+
+**Gunanya di perusahaan.** Menaksir harga dari deskripsi teks berlaku juga untuk mobil bekas, agunan, atau properti jaminan kredit. Klasifikasi citra dipakai untuk skrining dokumen dan foto. Kebiasaan menyimpan data ujian akhir membuat laporan performa model tidak menipu.
+
+**Kemampuan yang terbukti.** Klasifikasi citra · regresi dari teks · protokol validasi dengan holdout terkunci · pelaporan jujur.
+
 ## Task 1: mammogram classification
 
 **Data audit.** All 266 images were read without errors, with no exact or near duplicates. Images are large (median 3540 × 4740 px) and about a third of each image is black border. Classes: 80 Normal, 52 Benign, 80 Malignant.
